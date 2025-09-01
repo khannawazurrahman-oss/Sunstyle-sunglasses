@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SunStyle Sunglasses</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+    }
+
+    header {
+      background: #000 url('data:image/png;base64,PUT_HERO_IMAGE_BASE64_HERE') no-repeat center center/cover;
+      height: 100vh;
+      color: white;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    header h1 {
+      font-size: 4rem;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.5rem;
+    }
+
+    nav {
+      background: black;
+      color: white;
+      padding: 1rem;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0.5rem 1rem;
+    }
+
+    .collections {
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .collections h2 {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .product {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .product img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .product h3 {
+      margin: 0.5rem 0;
+    }
+
+    .contact {
+      background: #222;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .contact h2 {
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.5rem; }
+      header p { font-size: 1rem; }
+      nav { flex-direction: column; }
+      nav a { margin: 0.5rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SunStyle Sunglasses</h1>
+    <p>Style that protects your eyes</p>
+  </header>
+
+  <nav>
+    <a href="#collections">Collections</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="collections" id="collections">
+    <h2>Our Collection</h2>
+    <div class="products">
+      <div class="product">
+        <img src="data:image/png;base64,PUT_SUNGLASSES_1_BASE64_HERE" alt="Classic Aviators">
+        <h3>Classic Aviators</h3>
+        <p>₹1939</p>
+      </div>
+      <div class="product">
+        <img src="data:image/png;base64,PUT_SUNGLASSES_2_BASE64_HERE" alt="Round Vistage">
+        <h3>Round Vistage</h3>
+        <p>₹1959</p>
+      </div>
+      <div class="product">
+        <img src="data:image/png;base64,PUT_SUNGLASSES_3_BASE64_HERE" alt="Sport Shades">
+        <h3>Sport Shades</h3>
+        <p>₹1939</p>
+      </div>
+      <div class="product">
+        <img src="data:image/png;base64,PUT_SUNGLASSES_4_BASE64_HERE" alt="Trendy Cat Eye">
+        <h3>Trendy Cat Eye</h3>
+        <p>₹1999</p>
+      </div>
+      <div class="product">
+        <img src="data:image/png;base64,PUT_SUNGLASSES_5_BASE64_HERE" alt="Luxury Oversized">
+        <h3>Luxury Oversized</h3>
+        <p>₹1999</p>
+      </div>
+      <div class="product">
+        <img src="data:image/png;base64,PUT_SUNGLASSES_6_BASE64_HERE" alt="Polarised Travel">
+        <h3>Polarised Travel</h3>
+        <p>₹1939</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Name:</strong> Nawaz Ur Rahman Khan</p>
+    <p><strong>Phone:</strong> 9845927675</p>
+    <p><strong>Email:</strong> khannawazurrahman@gmail.com</p>
+  </section>
+</body>
+</html>
